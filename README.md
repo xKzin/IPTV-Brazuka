@@ -8,8 +8,10 @@ LISTA DE ALGUMAS DNS:
 | 1.1.1.1                                                              
 
 
+                                                                                                                        
 #Não mantenho nem hospedo transmições de qualquer tipo, sejam elas de canais de TV, séries, filmes, desenhos e etc. Este projeto apenas reúne e agrega links disponibilizados por terceiros de forma gratuita na internet!
 
+                                                                                                                                                                
 #Recomendo ultilizar o link raw do projeto para que os futuros updates sejam de forma automatizada!
 
 Canais TV -> https://raw.githubusercontent.com/xKzin/IPTV-Brazuka/main/IPTV-Brazuka.m3u                                     
@@ -20,10 +22,13 @@ https://github.com/limaalef/BrazilTVEPG
 https://github.com/CesarOvies/epg#%EF%B8%8F-arquitetura-e-funcionamento                                                                                
 
 
+                                                                                                                                                                  
 #CLOUDFLARE WARP NO SEU SMARTPHONE PODE AJUDAR EM ALGUNS CASOS DE PROBLEMA DE CONEXÃO                                                           
 ╰─➤IPHONE: https://apps.apple.com/us/app/1-1-1-1-faster-internet/id1423538627                                                                 
 ╰─➤ANDROID: https://play.google.com/store/apps/details?id=com.cloudflare.onedotonedotonedotone&pcampaignid
 
+
+                                                                                                                                                                                
                                                        
 #RECOMENDAÇÃO DE APLICATIVOS QUE COSTUMO USAR NO COMPUTADOR E NO IPHONE
 
