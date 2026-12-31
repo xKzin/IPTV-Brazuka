@@ -27,11 +27,13 @@ https://github.com/CesarOvies/epg#%EF%B8%8F-arquitetura-e-funcionamento
                                                        
 #RECOMENDAÇÃO DE APLICATIVOS QUE COSTUMO USAR NO COMPUTADOR E NO IPHONE
 
+| ynoTV - WINDOWS -> https://github.com/tbeezy/ynotv/releases                                                                                                                     
+
+| Extreme InfiniTV -> https://github.com/infinitel8p/Extreme-InfiniTV/releases/tag/v1.9.0                                                                                 
+                                                                                                                                                           
 | IP-TV Player - WINDOWS -> https://borpas.info/iptvplayer
 
 | Fred TV - WINDOWS -> https://github.com/Fredolx/open-tv/releases
-
-| ynoTV - WINDOWS -> https://github.com/tbeezy/ynotv/releases
 
 | IPTV Fluent Player - WINDOWS -> https://apps.microsoft.com/detail/9pkmdlwbc8zj?hl=pt-BR&gl=BR
 
