@@ -1,3 +1,12 @@
+SE ESTVER ENFRENTANDO BLOQUEIOS, EXPERIMENTE USAR UMA DNS. TALVES AJUDE!
+LISTA DE ALGUMAS DNS:
+| 49.12.222.213
+| 88.198.122.154
+| 49.12.223.2
+| 49.12.43.208
+| 1.1.1.1
+
+
 #Não mantenho nem hospedo transmições de qualquer tipo, sejam elas de canais de TV, séries, filmes, desenhos e etc. Este projeto apenas reúne e agrega links disponibilizados por terceiros de forma gratuita na internet!
 
 #Recomendo ultilizar o link raw do projeto para que os futuros updates sejam de forma automatizada!
