@@ -34,7 +34,7 @@ https://github.com/CesarOvies/epg#%EF%B8%8F-arquitetura-e-funcionamento
 
 | ynoTV - WINDOWS -> https://github.com/tbeezy/ynotv/releases                                                                                                                     
 
-| Extreme InfiniTV -> https://github.com/infinitel8p/Extreme-InfiniTV/releases/tag/v1.9.0                                                                                 
+| Extreme InfiniTV - WINIDOWS/SMARTPHONE E TV ANDROID -> https://github.com/infinitel8p/Extreme-InfiniTV/releases/tag/v1.9.0                                                                                 
                                                                                                                                                            
 | IP-TV Player - WINDOWS -> https://borpas.info/iptvplayer
 
