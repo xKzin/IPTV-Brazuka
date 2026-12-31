@@ -19,7 +19,7 @@ Filmes e Séries -> https://raw.githubusercontent.com/xKzin/IPTV-Brazuka/main/Fi
 
 Se estiver precisando de EPG, aqui esta dois que recomendo                                                                                               
 https://github.com/limaalef/BrazilTVEPG                                                                                              
-https://github.com/CesarOvies/epg#%EF%B8%8F-arquitetura-e-funcionamento                                                                                
+https://raw.githubusercontent.com/CesarOvies/EPG-AutoAdjusted/main/output/epg.xml.gz                                                                               
 
 
                                                                                                                                                                   
