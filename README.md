@@ -1,5 +1,6 @@
 SE ESTVER ENFRENTANDO BLOQUEIOS, EXPERIMENTE USAR UMA DNS. TALVES AJUDE!                                                                    
 LISTA DE ALGUMAS DNS:
+                                                                                                      
 | 49.12.222.213                                                                       
 | 88.198.122.154                                                          
 | 49.12.223.2                                                                
