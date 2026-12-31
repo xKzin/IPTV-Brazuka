@@ -40,6 +40,4 @@ https://github.com/CesarOvies/epg#%EF%B8%8F-arquitetura-e-funcionamento
 
 | Fred TV - WINDOWS -> https://github.com/Fredolx/open-tv/releases
 
-| IPTV Fluent Player - WINDOWS -> https://apps.microsoft.com/detail/9pkmdlwbc8zj?hl=pt-BR&gl=BR
-
-| IPTV Fluent Player - iPHONE -> https://apps.apple.com/us/app/iptv-fluent-player/id6744343679
+| IPTV Core - iPHONE -> [https://apps.apple.com/us/app/iptv-fluent-player/id6744343679](https://apps.apple.com/app/id6754688595)
